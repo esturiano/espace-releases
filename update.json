@@ -1,8 +1,8 @@
 {
-  "versionName": "0.4.5",
-  "versionCode": 333,
-  "apkUrl": "apk/eSpace-0.4.5.apk",
-  "sha256": "8934ad0fdc92c53375446b9e76988184e9ed2a07b39e090402e424fc0ac7cfa3",
-  "notes": "На разделителе появилась кнопка ×: снять сплит можно, не заходя в уведомления.",
+  "versionName": "0.4.6",
+  "versionCode": 334,
+  "apkUrl": "apk/eSpace-0.4.6.apk",
+  "sha256": "2c09dcc5f3b36e28f035107ff9ed70b4c72d38ca136f07f562a5fe533f51fa60",
+  "notes": "Починены кнопки диагностики: раньше они падали с NetworkOnMainThreadException и на машине не показали бы ничего. Добавлена кнопка «Открыть установку».",
   "releasedAt": "2026-12-05"
 }
