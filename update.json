@@ -1,8 +1,8 @@
 {
-  "versionName": "0.5.6",
-  "versionCode": 344,
-  "apkUrl": "apk/eSpace-0.5.6.apk",
-  "sha256": "33cb211c2ce9a5eec9f9770514cf8d0a7661bd6417d400e5e199e0f06ce9fcbd",
-  "notes": "Сплит собран как в Toolbox: штатная пара primary+secondary. Оба окна видимы, второе больше не гаснет. Схема снята с работающего сплита Toolbox на машине: стеки mode=3 и mode=4.",
+  "versionName": "0.5.7",
+  "versionCode": 345,
+  "apkUrl": "apk/eSpace-0.5.7.apk",
+  "sha256": "ea6279d10067c8240baa9537bd0243d02c2eb385b1acfa363439f656c62ba547",
+  "notes": "Сплит собран так же, как в Toolbox: обе программы запускаются сразу в свои половины (primary 3 / secondary 4), границы ставятся только setBounds по токенам задач, без смены оконного режима. Схема прочитана в splitorg.dex из Toolbox.",
   "releasedAt": "2026-12-05"
 }
