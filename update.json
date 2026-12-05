@@ -1,8 +1,8 @@
 {
-  "versionName": "0.4.6",
-  "versionCode": 334,
-  "apkUrl": "apk/eSpace-0.4.6.apk",
-  "sha256": "2c09dcc5f3b36e28f035107ff9ed70b4c72d38ca136f07f562a5fe533f51fa60",
-  "notes": "Починены кнопки диагностики: раньше они падали с NetworkOnMainThreadException и на машине не показали бы ничего. Добавлена кнопка «Открыть установку».",
+  "versionName": "0.4.7",
+  "versionCode": 335,
+  "apkUrl": "apk/eSpace-0.4.7.apk",
+  "sha256": "eb2aa2f9330eea1ffa315f4f94dc60c858f13095d2947a3348bc890d9d7dc726",
+  "notes": "Перетаскивание разделителя больше не сбрасывается держателем; кнопка × переехала вниз, чтобы не мешать жесту.",
   "releasedAt": "2026-12-05"
 }
