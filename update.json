@@ -1,8 +1,8 @@
 {
-  "versionName": "0.3.4",
-  "versionCode": 322,
-  "apkUrl": "apk/eSpace-0.3.4.apk",
-  "sha256": "9846cdb63bb4496eb5993319dcf9982669eb379f9c25e593c8ef2ed82df7a85b",
-  "notes": "Версия 0.3.4.",
+  "versionName": "0.3.5",
+  "versionCode": 323,
+  "apkUrl": "apk/eSpace-0.3.5.apk",
+  "sha256": "9869dbd43c17175e61a53ece3b2437bf159441145605c6a3c765ac9be52ce6ee",
+  "notes": "Версия 0.3.5.",
   "releasedAt": "2026-12-05"
 }
