@@ -1,8 +1,8 @@
 {
-  "versionName": "0.3.2",
-  "versionCode": 320,
-  "apkUrl": "apk/eSpace-0.3.2.apk",
-  "sha256": "9100b5e1093d23b11f598b0b5f12fc4ff0ef268a0d5aff1075a74c6119644a92",
-  "notes": "Версия 0.3.2.",
+  "versionName": "0.3.3",
+  "versionCode": 321,
+  "apkUrl": "apk/eSpace-0.3.3.apk",
+  "sha256": "c437ac6ada294113c4f25724ffe40f27624a94b0ab9178e2e9ed2e0cec925a44",
+  "notes": "Обновления теперь из приложения: проверка канала на GitHub, сверка контрольной суммы скачанного APK и понятные сообщения при проблемах с сетью или часами.",
   "releasedAt": "2026-12-05"
 }
