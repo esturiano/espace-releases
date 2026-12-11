@@ -1,8 +1,8 @@
 {
-  "versionName": "0.1.5",
-  "versionCode": 368,
-  "apkUrl": "apk/eSpace-0.1.5.apk",
-  "sha256": "01f02b929a7ca02914b1616d5105da7094ceffb55c4d749452bda605fd6b2941",
-  "notes": "USB-модем в Сервисах, раздел Твики, аудит на окирпичивание",
-  "releasedAt": "2026-12-08"
+  "versionName": "0.1.6",
+  "versionCode": 369,
+  "apkUrl": "apk/eSpace-0.1.6.apk",
+  "sha256": "a53a5f910a45a61fca8e28c7c086bd132d82b7470393d1d182caefc9171fb556",
+  "notes": "Канал обновлений переехал в каталог espace/ репозитория релизов.",
+  "releasedAt": "2026-12-11"
 }
