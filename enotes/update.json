@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.0",
-  "notes": "- Новая иконка приложения на всех платформах (Linux, Windows, Android)\n- Значок обновления заметок заменён на стрелки; размер как у «Поделиться» и лупы\n- Исправлено обновление APK по воздуху: единый ключ подписи и versionCode\n- В канал публикуются только .apk и .deb, хранятся две последние версии",
+  "versionName": "1.2.2",
+  "notes": "",
   "releasedAt": "2026-12-12",
-  "apkUrl": "apk/enotes-1.2.0.apk",
-  "sha256": "dcb29ec3a791eb97e8c8fdb56096f2dbe27883393565f85db64717597772935a",
-  "size": 35522767,
+  "apkUrl": "apk/enotes-1.2.2.apk",
+  "sha256": "d1593810a73bef8ea0093c87605a3a026a3d5c22ea5f7cb0c85058d2eb91aabe",
+  "size": 35101024,
   "packages": {
-    "deb": { "url": "deb/enotes_1.2.0_amd64.deb", "sha256": "790387f5fd5b1d3df04de2508b50b402f64bbe5bb35c65cdb30f05665627df88" }
+    "deb": { "url": "deb/enotes_1.2.2_amd64.deb", "sha256": "cef27ae2e58ec235103b5b31c814082377bc82e0c5970cee4138717214948f21" }
   }
 }
