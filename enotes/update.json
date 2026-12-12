@@ -1,12 +1,11 @@
 {
-  "versionName": "1.1.0",
-  "notes": "- Оформление Breeze: тёмная и светлая схемы, акцент из системы\n- Обновление пакетами .deb, AppImage или .exe: прогресс и подтверждение\n- Пакеты втрое меньше: из раскладки убраны неиспользуемые модули Qt",
-  "releasedAt": "2026-12-11",
-  "apkUrl": "apk/enotes-1.1.0.apk",
-  "sha256": "4ea01b32ee67143d406eecb627846d7c8089b4bd8b728d17cd668309236a512d",
-  "size": 36346208,
+  "versionName": "1.2.0",
+  "notes": "- Новая иконка приложения на всех платформах (Linux, Windows, Android)\n- Значок обновления заметок заменён на стрелки; размер как у «Поделиться» и лупы\n- Исправлено обновление APK по воздуху: единый ключ подписи и versionCode\n- В канал публикуются только .apk и .deb, хранятся две последние версии",
+  "releasedAt": "2026-12-12",
+  "apkUrl": "apk/enotes-1.2.0.apk",
+  "sha256": "dcb29ec3a791eb97e8c8fdb56096f2dbe27883393565f85db64717597772935a",
+  "size": 35522767,
   "packages": {
-    "deb": { "url": "deb/enotes_1.1.0_amd64.deb", "sha256": "e17ee9d9bcbf4c4481b6146c7dbfe813588ec6cd7286f148f7f8d93d2f59f5a5" },
-    "appimage": { "url": "AppImage/enotes_1.1.0_x86_64.AppImage", "sha256": "2f039fc341d559e497775ea6ebd106ff1260101b54b68cfc5b9384435e7a0464" }
+    "deb": { "url": "deb/enotes_1.2.0_amd64.deb", "sha256": "790387f5fd5b1d3df04de2508b50b402f64bbe5bb35c65cdb30f05665627df88" }
   }
 }
