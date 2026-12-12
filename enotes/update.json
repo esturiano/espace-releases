@@ -1,11 +1,11 @@
 {
-  "versionName": "1.2.2",
+  "versionName": "1.2.3",
   "notes": "",
   "releasedAt": "2026-12-12",
-  "apkUrl": "apk/enotes-1.2.2.apk",
-  "sha256": "d1593810a73bef8ea0093c87605a3a026a3d5c22ea5f7cb0c85058d2eb91aabe",
+  "apkUrl": "apk/enotes-1.2.3.apk",
+  "sha256": "14ba531721e3cd71997185fc02c8211170573ab270e99bf48a2729867967d7dc",
   "size": 35101024,
   "packages": {
-    "deb": { "url": "deb/enotes_1.2.2_amd64.deb", "sha256": "cef27ae2e58ec235103b5b31c814082377bc82e0c5970cee4138717214948f21" }
+    "deb": { "url": "deb/enotes_1.2.3_amd64.deb", "sha256": "31a9bd58b5626a7d4cf181a5024c1e252e600011a0de5694a3731af911d4ec66" }
   }
 }
