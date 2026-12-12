@@ -1,12 +1,12 @@
 {
-  "versionName": "1.2.3",
-  "notes": "- Окно обновления: «Скачать» → прогресс → «Установить»/«Отменить», без лишних подтверждений\n- Полоса прогресса обновления — собственная, в стиле Breeze (не стиля Qt)\n- Иконка в трее: закрытие окна сворачивает приложение, ЛКМ/ПКМ на иконке\n- Пакеты заметно меньше: из деплоя убраны неиспользуемые модули Qt\n- Android: проверка обновлений по HTTPS снова работает (OpenSSL в APK)\n- Новая иконка приложения на всех платформах",
+  "versionName": "1.2.4",
+  "notes": "",
   "releasedAt": "2026-12-12",
-  "apkUrl": "apk/enotes-1.2.3.apk",
-  "sha256": "14ba531721e3cd71997185fc02c8211170573ab270e99bf48a2729867967d7dc",
+  "apkUrl": "apk/enotes-1.2.4.apk",
+  "sha256": "468e8b745916f4aa9b94adb8c61607cab2205ab1d6aa6309c760eb4efd8f61ff",
   "size": 35101024,
   "packages": {
-    "appimage": { "url": "AppImage/enotes_1.2.3_x86_64.AppImage", "sha256": "7a7ac0e3358af92bd03a03eac5be2a1be9d9b5771c609322ed326a934f4ae4bb" },
-    "deb": { "url": "deb/enotes_1.2.3_amd64.deb", "sha256": "31a9bd58b5626a7d4cf181a5024c1e252e600011a0de5694a3731af911d4ec66" }
+    "deb": { "url": "deb/enotes_1.2.4_amd64.deb", "sha256": "691ed250b83b621328092827d5353b366d302d7129b48d06a4eb94aff7444654" },
+    "appimage": { "url": "AppImage/enotes_1.2.4_x86_64.AppImage", "sha256": "0e50feb76d6ceb8116b7f3a2df7c06477ad92b8489304e2b4faef082a6471e17" }
   }
 }
