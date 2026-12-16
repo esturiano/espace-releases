@@ -1,9 +1,8 @@
 {
-  "versionName": "0.2.2",
+  "versionName": "0.2.3",
   "notes": "",
   "releasedAt": "2026-12-16",
   "packages": {
-    "deb": { "url": "deb/etools_0.2.2_amd64.deb", "sha256": "c67656d7e91a1b46c1f1664e3646c4c222f61b87fc75cb5a332b71607e784f37" },
-    "appimage": { "url": "AppImage/etools_0.2.2_x86_64.AppImage", "sha256": "08fbbba9efc7cff3b2cbc7b9cee30ca28bc7b560d332cdf50fd30110d39dcfa1" }
+    "deb": { "url": "deb/etools_0.2.3_amd64.deb", "sha256": "0b4001436f7fbc0959934918f16f9b4ea416a599ef311debd48f6ac827e4d1e4" }
   }
 }
