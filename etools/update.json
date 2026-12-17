@@ -1,8 +1,8 @@
 {
-  "versionName": "0.2.4",
+  "versionName": "1.0.2",
   "notes": "",
-  "releasedAt": "2026-12-16",
+  "releasedAt": "2026-12-17",
   "packages": {
-    "deb": { "url": "deb/etools_0.2.4_amd64.deb", "sha256": "305b996943e526d2d323ce40d37fbade345bf68641ef45e4d0121cd7c6161d4a" }
+    "deb": { "url": "deb/etools_1.0.2_amd64.deb", "sha256": "86e24c63c19560020122c186bbcf44c341697ceb91b509599f98bc9c11f6f505" }
   }
 }
