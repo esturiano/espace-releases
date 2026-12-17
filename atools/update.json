@@ -1,9 +1,9 @@
 {
-  "versionName": "2.3.1",
-  "versionCode": 13,
-  "apkUrl": "apk/atools-2.3.1.apk",
-  "sha256": "cdcf92d2a929ad497965514c68edf39b727c0ae6fc95e832e60c69eb4a1d9aeb",
-  "size": 22049009,
-  "notes": "- Скачивание полётных логов с борта: ArduPilot (.bin) по MAVFTP\n- Betaflight Blackbox с встроенной флеш и SD-карты\n- Продолжение загрузки после обрыва связи\n- «История обновлений» в «Настройках»",
-  "releasedAt": "2026-12-11"
+  "versionName": "2.3.2",
+  "versionCode": 14,
+  "apkUrl": "apk/atools-2.3.2.apk",
+  "sha256": "a04f872a2a50266f765d59eb218c07c16d943d294ee0afb6f237418d82f0d4a1",
+  "size": 22081777,
+  "notes": "- Восстановление платы через DFU на вкладке «Контроль»\n- Проверка обновлений в фоне при запуске, кнопка «Позднее»",
+  "releasedAt": "2026-12-17"
 }
