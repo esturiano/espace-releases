@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.5",
-  "notes": "",
+  "versionName": "1.0.6",
+  "notes": "- Обновления .deb и .exe публикуются независимо: у каждого вида своя версия и свои изменения\n- Исправлена публикация пакетов: Linux публикует .deb, Windows — setup .exe",
   "releasedAt": "2026-12-18",
   "packages": {
-    "deb": { "version": "1.0.5", "url": "deb/etools_1.0.5_amd64.deb", "sha256": "de9babac421003cce7f914b566c1efe0ebec15e8366c5fc986051fbd82da45e5", "notes": "" },
+    "deb": { "version": "1.0.6", "url": "deb/etools_1.0.6_amd64.deb", "sha256": "d033a207136b1b8f725badea45fea5ec63f9ac11fe97ed7a581654b85b0265cb", "notes": "- Обновления .deb и .exe публикуются независимо: у каждого вида своя версия и свои изменения\n- Исправлена публикация пакетов: Linux публикует .deb, Windows — setup .exe" },
     "exe": { "version": "1.0.4", "url": "exe/etools-Setup-1.0.4.exe", "sha256": "c33102805f1ab50a7a15abc204885c526e15d9255a3b2b0d4978aaef852433eb", "notes": "" }
   }
 }
