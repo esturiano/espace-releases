@@ -4,6 +4,6 @@
   "releasedAt": "2026-12-18",
   "packages": {
     "deb": { "version": "1.0.6", "url": "deb/etools_1.0.6_amd64.deb", "sha256": "d033a207136b1b8f725badea45fea5ec63f9ac11fe97ed7a581654b85b0265cb", "notes": "- Обновления .deb и .exe публикуются независимо: у каждого вида своя версия и свои изменения\n- Исправлена публикация пакетов: Linux публикует .deb, Windows — setup .exe" },
-    "exe": { "version": "1.0.4", "url": "exe/etools-Setup-1.0.4.exe", "sha256": "c33102805f1ab50a7a15abc204885c526e15d9255a3b2b0d4978aaef852433eb", "notes": "" }
+    "exe": { "version": "1.0.6", "url": "exe/etools-Setup-1.0.6.exe", "sha256": "f6f1707974a8773a4b9d86fee8aaeb28eb30aaa1b383cd72914cef6e263cbe18", "notes": "- Обновления .deb и .exe публикуются независимо: у каждого вида своя версия и свои изменения\n- Исправлена публикация пакетов: Linux публикует .deb, Windows — setup .exe" }
   }
 }
