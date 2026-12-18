@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.4",
+  "versionName": "1.0.5",
   "notes": "",
-  "releasedAt": "2026-12-17",
+  "releasedAt": "2026-12-18",
   "packages": {
-    "exe": { "url": "exe/etools-Setup-1.0.4.exe", "sha256": "c33102805f1ab50a7a15abc204885c526e15d9255a3b2b0d4978aaef852433eb" },
-    "deb": { "url": "deb/etools_1.0.4_amd64.deb", "sha256": "0b12eba7c4fffaabd84d6851036530f9e606971f63785c6a30c39834a76fcc48" }
+    "deb": { "version": "1.0.5", "url": "deb/etools_1.0.5_amd64.deb", "sha256": "de9babac421003cce7f914b566c1efe0ebec15e8366c5fc986051fbd82da45e5", "notes": "" },
+    "exe": { "version": "1.0.4", "url": "exe/etools-Setup-1.0.4.exe", "sha256": "c33102805f1ab50a7a15abc204885c526e15d9255a3b2b0d4978aaef852433eb", "notes": "" }
   }
 }
