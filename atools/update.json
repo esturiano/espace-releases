@@ -1,9 +1,9 @@
 {
-  "versionName": "2.3.5",
-  "versionCode": 17,
-  "apkUrl": "apk/atools-2.3.5.apk",
-  "sha256": "3b27b54414aa4aa569852457a8f48fd6536edb86e2152d85b66cf91e6cb4deed",
+  "versionName": "2.3.6",
+  "versionCode": 18,
+  "apkUrl": "apk/atools-2.3.6.apk",
+  "sha256": "ccd6328c65f351411a3c62ce9ff9728da9d4f629ac5978763d9d55c9c8f41912",
   "size": 22114545,
-  "notes": "- Исправлено определение платы: Betaflight теперь определяется только по MSP_FC_VARIANT=BTFL, ArduPilot с ответом ARDU больше не принимается за Betaflight и определяется как MAVLink\n- На плате ArduPilot с USB-портом в режиме MSP выводится подсказка переключить SERIAL0_PROTOCOL на MAVLink2",
+  "notes": "- Уточнено назначение полных образов .hex/.bin для ArduPilot: они пишутся только через восстановление в DFU, а не поверх работающей прошивки",
   "releasedAt": "2026-12-22"
 }
