@@ -1,9 +1,9 @@
 {
-  "versionName": "2.3.4",
-  "versionCode": 16,
-  "apkUrl": "apk/atools-2.3.4.apk",
-  "sha256": "546d851d606644a57a94a63a390344fdd49b0f11ac3c16b4ed71b3a3174beb2b",
+  "versionName": "2.3.5",
+  "versionCode": 17,
+  "apkUrl": "apk/atools-2.3.5.apk",
+  "sha256": "3b27b54414aa4aa569852457a8f48fd6536edb86e2152d85b66cf91e6cb4deed",
   "size": 22114545,
-  "notes": "- Полная очистка платы (Full Chip Erase) на вкладке «Контроль»: постраничное стирание памяти через DFU, плата Betaflight сама переходит в загрузчик",
+  "notes": "- Исправлено определение платы: Betaflight теперь определяется только по MSP_FC_VARIANT=BTFL, ArduPilot с ответом ARDU больше не принимается за Betaflight и определяется как MAVLink\n- На плате ArduPilot с USB-портом в режиме MSP выводится подсказка переключить SERIAL0_PROTOCOL на MAVLink2",
   "releasedAt": "2026-12-22"
 }
