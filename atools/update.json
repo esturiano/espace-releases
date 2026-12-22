@@ -1,9 +1,9 @@
 {
-  "versionName": "2.3.3",
-  "versionCode": 15,
-  "apkUrl": "apk/atools-2.3.3.apk",
-  "sha256": "3ade96049dffb6a101f626ed48e744f7fed9c0780c079c90902593a08be6565e",
-  "size": 22081777,
-  "notes": "- Обновление: одно окно подтверждения, после загрузки APK сразу передаётся установщику",
-  "releasedAt": "2026-12-17"
+  "versionName": "2.3.4",
+  "versionCode": 16,
+  "apkUrl": "apk/atools-2.3.4.apk",
+  "sha256": "546d851d606644a57a94a63a390344fdd49b0f11ac3c16b4ed71b3a3174beb2b",
+  "size": 22114545,
+  "notes": "- Полная очистка платы (Full Chip Erase) на вкладке «Контроль»: постраничное стирание памяти через DFU, плата Betaflight сама переходит в загрузчик",
+  "releasedAt": "2026-12-22"
 }
