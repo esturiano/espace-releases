@@ -1,9 +1,9 @@
 {
   "versionName": "0.3.4",
   "notes": "- Темы «Жидкое стекло» и «Блюр» заменены на HusLiquidGlass (пресеты Clear и Frosted)\n- Акцент стеклянных тем изменён на #0ea5e9",
-  "releasedAt": "2026-12-24",
+  "releasedAt": "2026-12-25",
   "packages": {
     "deb": { "version": "0.3.4", "url": "deb/edocs_0.3.4_amd64.deb", "sha256": "d35f27d4f3105dd136d917a9faaafc9a5460a88008f29c37db6dc6db8d5b79a0", "notes": "- Темы «Жидкое стекло» и «Блюр» заменены на HusLiquidGlass (пресеты Clear и Frosted)\n- Акцент стеклянных тем изменён на #0ea5e9" },
-    "exe": { "version": "0.3.3", "url": "exe/Edocs-Setup-0.3.3.exe", "sha256": "931adef8c2b5d8238730dcc0f5f349b307ecfa10aaba9743b817a5ccc4feec87", "notes": "- История обновлений: добавлены все выпуски, а не только первый и последний" }
+    "exe": { "version": "0.3.4", "url": "exe/Edocs-Setup-0.3.4.exe", "sha256": "ab45f20fd0ded901c20e3ec2bcb31d827680930d5b8ca65e25da5a527d79f363", "notes": "- Темы «Жидкое стекло» и «Блюр» заменены на HusLiquidGlass (пресеты Clear и Frosted)\n- Акцент стеклянных тем изменён на #0ea5e9" }
   }
 }
