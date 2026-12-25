@@ -3,7 +3,7 @@
   "notes": "- ╥хь√ л╞шфъюх ёЄхъыю╗ ш л┴ы■Ё╗ чрьхэхэ√ эр HusLiquidGlass (яЁхёхЄ√ Clear ш Frosted)\n- ╤юїЁрэ╕ээ√х эрёЄЁющъш ёЄрЁ√ї Єхь яхЁхэюё Єё  ртЄюьрЄшўхёъш",
   "releasedAt": "2026-12-25",
   "packages": {
-    "exe": { "version": "2.2.3", "url": "exe/SitlManager-Setup-2.2.3.exe", "sha256": "e608e231b7f611aeb7c0cb665dc01e9fbb88ee8db0ab9936323076efb3e40f54", "notes": "- ╥хь√ л╞шфъюх ёЄхъыю╗ ш л┴ы■Ё╗ чрьхэхэ√ эр HusLiquidGlass (яЁхёхЄ√ Clear ш Frosted)\n- ╤юїЁрэ╕ээ√х эрёЄЁющъш ёЄрЁ√ї Єхь яхЁхэюё Єё  ртЄюьрЄшўхёъш" },
+    "exe": { "version": "2.2.3", "url": "exe/SitlManager-Setup-2.2.3.exe", "sha256": "4cfab9641b460cfa235fa706ed3f3d694f3f6123279465c1869ce1a234b33b66", "notes": "- ╥хь√ л╞шфъюх ёЄхъыю╗ ш л┴ы■Ё╗ чрьхэхэ√ эр HusLiquidGlass (яЁхёхЄ√ Clear ш Frosted)\n- ╤юїЁрэ╕ээ√х эрёЄЁющъш ёЄрЁ√ї Єхь яхЁхэюё Єё  ртЄюьрЄшўхёъш" },
     "deb": { "version": "2.2.3", "url": "deb/sitl-manager_2.2.3_amd64.deb", "sha256": "62e6c4244d37108485b79baf9bf223c3ff0126c4bc85f328e13e56a368c65c3d", "notes": "" }
   }
 }
