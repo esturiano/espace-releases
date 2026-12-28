@@ -6,6 +6,7 @@
   "sha256": "35501f29332e6996c63675ccfc6b32ca22cc3ad9d76a8b57d4a55f3d853b26b0",
   "size": 35211616,
   "packages": {
+    "exe": { "url": "exe/enotes-Setup-1.3.7.exe", "sha256": "73910eec9c6804ffee796c2b58289e42fc3618e7e8324a5190aa15d48a6549e4" },
     "deb": { "url": "deb/enotes_1.3.7_amd64.deb", "sha256": "a15bb783f58c5533cead0f988b15eb7dfe9cab9378d1ca425fd8ef7c80512b0f" },
     "appimage": { "url": "AppImage/enotes_1.3.7_x86_64.AppImage", "sha256": "d2973aad626883b02fc80aac34aedbb3dfbacf8ad32708ebde06ca97b67b77fb" }
   }
