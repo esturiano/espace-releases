@@ -1,13 +1,12 @@
 {
-  "versionName": "1.3.6",
-  "notes": "- Темы «Жидкое стекло» и «Блюр» заменены на HusLiquidGlass (пресеты Clear и Frosted)\n- Акцент стеклянных тем изменён на #0ea5e9; старые темы из настроек переносятся автоматически",
-  "releasedAt": "2026-12-25",
-  "apkUrl": "apk/enotes-1.3.6.apk",
-  "sha256": "7d493484d1bca1e23507ef4b84da71452df3fa18aa1a97afb25911fcec805604",
+  "versionName": "1.3.7",
+  "notes": "- Второй экземпляр приложения больше не запускается, если приложение уже открыто",
+  "releasedAt": "2026-12-28",
+  "apkUrl": "apk/enotes-1.3.7.apk",
+  "sha256": "35501f29332e6996c63675ccfc6b32ca22cc3ad9d76a8b57d4a55f3d853b26b0",
   "size": 35211616,
   "packages": {
-    "deb": { "url": "deb/enotes_1.3.6_amd64.deb", "sha256": "cd8ffaccf6bf4015dea4a12d5cabc8994aca501e4167eff9e8d4132d1ae3c255" },
-    "appimage": { "url": "AppImage/enotes_1.3.6_x86_64.AppImage", "sha256": "3247d5081a537afdc3795cffef0071f85c81fc070fa79a6057bcc04d13eca882" },
-    "exe": { "url": "exe/enotes-Setup-1.3.6.exe", "sha256": "46ab581d6ec7783d4df7dbd3c29343bf85800a9dcc441da64309fff06e46efad" }
+    "deb": { "url": "deb/enotes_1.3.7_amd64.deb", "sha256": "a15bb783f58c5533cead0f988b15eb7dfe9cab9378d1ca425fd8ef7c80512b0f" },
+    "appimage": { "url": "AppImage/enotes_1.3.7_x86_64.AppImage", "sha256": "d2973aad626883b02fc80aac34aedbb3dfbacf8ad32708ebde06ca97b67b77fb" }
   }
 }
